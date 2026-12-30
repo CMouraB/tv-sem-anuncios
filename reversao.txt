@@ -1,0 +1,34 @@
+# Reversao TV TCL 2026-12-30: rodar no PC, na pasta platform-tools
+# adb connect <IP-DA-TV>:5555
+adb -s <IP-DA-TV>:5555 shell pm enable com.tcl.bi
+adb -s <IP-DA-TV>:5555 shell pm enable com.tcl.tv.tclhome_passive
+adb -s <IP-DA-TV>:5555 shell pm enable com.tcl.tv.tclhome_master
+adb -s <IP-DA-TV>:5555 shell pm enable com.tcl.notereminder
+adb -s <IP-DA-TV>:5555 shell pm enable com.tcl.messagebox
+adb -s <IP-DA-TV>:5555 shell pm enable com.tcl.usercenter
+adb -s <IP-DA-TV>:5555 shell pm enable com.tcl.useragreement
+adb -s <IP-DA-TV>:5555 shell pm enable com.tcl.copydatatotv
+adb -s <IP-DA-TV>:5555 shell pm enable com.tcl.waterfall.overseas
+adb -s <IP-DA-TV>:5555 shell pm enable com.tcl.tvweishi
+adb -s <IP-DA-TV>:5555 shell pm enable com.tcl.appmarket2
+adb -s <IP-DA-TV>:5555 shell pm enable com.tcl.esticker
+adb -s <IP-DA-TV>:5555 shell pm enable com.google.android.tvrecommendations
+adb -s <IP-DA-TV>:5555 shell pm enable com.google.android.videos
+adb -s <IP-DA-TV>:5555 shell pm enable com.google.android.play.games
+adb -s <IP-DA-TV>:5555 shell pm enable com.android.printspooler
+adb -s <IP-DA-TV>:5555 shell pm enable com.tcl.samba
+adb -s <IP-DA-TV>:5555 shell pm enable com.google.android.katniss
+adb -s <IP-DA-TV>:5555 shell pm enable com.google.android.tv.assistant
+adb -s <IP-DA-TV>:5555 shell pm enable com.tcl.smartalexa
+adb -s <IP-DA-TV>:5555 shell pm enable com.google.android.apps.mediashell
+adb -s <IP-DA-TV>:5555 shell pm enable com.google.android.youtube.tvmusic
+adb -s <IP-DA-TV>:5555 shell pm enable com.google.android.backdrop
+adb -s <IP-DA-TV>:5555 shell pm enable com.google.android.tts
+adb -s <IP-DA-TV>:5555 shell pm enable com.google.android.marvin.talkback
+adb -s <IP-DA-TV>:5555 shell pm enable com.google.android.speech.pumpkin
+adb -s <IP-DA-TV>:5555 shell pm enable com.android.dreams.basic
+adb -s <IP-DA-TV>:5555 shell pm enable com.google.android.tvlauncher
+# screensaver original: settings put secure screensaver_enabled 1
+adb -s <IP-DA-TV>:5555 shell pm enable com.tcl.appstatecontroller
+adb -s <IP-DA-TV>:5555 shell pm enable com.amazon.amazonvideo.livingroom
+adb -s <IP-DA-TV>:5555 shell pm enable com.tcl.MultiScreenInteraction_TV
